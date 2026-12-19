@@ -1,6 +1,21 @@
 {
     "photos": [
         {
+            "filename": "assets/evenements/event_0301.png",
+            "alt": "Nathalie VoyanceBienEtre",
+            "caption": "Douai - Meditation"
+        },
+        {
+            "filename": "assets/evenements/event_0901.jpg",
+            "alt": "Nathalie VoyanceBienEtre",
+            "caption": "Boulogne-sur-Mer - Salon Bien-Etre"
+        },
+        {
+            "filename": "assets/evenements/event_1601.png",
+            "alt": "Nathalie VoyanceBienEtre",
+            "caption": "Douai - Formation Magnetisme"
+        },
+        {
             "filename": "assets/evenements/event_3001.png",
             "alt": "Nathalie VoyanceBienEtre",
             "caption": "Douai - Formation Pendule"
